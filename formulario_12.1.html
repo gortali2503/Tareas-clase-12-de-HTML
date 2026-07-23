@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <!-- Título para el navegador y los buscadores -->
+    <title>Ejercicios clase 12</title>
+
+    <!-- Descripción de la página para los buscadores -->
+    <meta name="description" content="Página de tareas de la clase 12: Tarea 12.1 Formularios">
+
+    <!-- Palabras clave para los buscadores -->
+    <meta name="keywords" content="p,h1,h2,h3,h4,h5">
+
+    <!-- Autor de la página -->
+    <meta name="keyword" content="Gabriela Ortali">
+
+    <!-- Favicon de la página -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon" ! Codificación <meta charset="UTF-8">
+
+    <!-- Para que la web sea responsive -->
+    <meta name="vieport" content="#1e7bbf">
+
+</head>
+
+<body>
+    <header>
+        <h1>Tareas 12.1 </h1>
+        <p><a href="index.html">vuelta atrás</a></p>
+        <hr />
+    </header>
+
+    <main>
+        <h2>Formulario de Registro - Mi web</h2>
+        <hr>
+        <form action="" method="get">
+            <p>
+                Ingrese sus nombres:
+                <input type="text" name="nombre" maxlength="50" required id="name">
+            </p>
+
+            <!--Opcion con label-->
+            <label for="apellido">Ingrese sus apellidos:</label>
+            <input type="text" name="apellido" id="apellido" maxlength="50" required>
+            <!--p>
+                Ingrese sus apellidos:
+                <input type="text" name="apellido" maxlength="50" required>
+            </p-->
+
+            <p>
+                Ingrese su sexo:
+                <input type="radio" name="sexo" value="masculino" id="masculino"> <!--el id es para relacionarlo con el label
+                                De igual forma funciona sin el id solo que no se selecciona la casilla de forma automática-->
+                <label for="masculino">Masculino</label>
+                <input type="radio" name="sexo" value="femenino" id ="femenino">
+                <label for="femenino">Femenino</label>
+            </p>
+
+            <p>
+                <label for="email">Ingrese su correo electrónico:</label>
+                <input type="email" name="email" id="email">
+            </p>
+
+            <!--<p>
+                <input type="checkbox" name="info" value="acepto" autofocus> Deseo recibir información sobre novedades y ofertas
+            </p>-->
+            
+            <p>
+                <input type="checkbox" name="proteccion" id="proteccion" required>
+                <label for="proteccion">Declaro haber leido y aceptar las condiciones generales del programa y la normativa sobre protección de datos</label>
+            </p>
+
+            <p>
+                <input type="checkbox" name="novedades" id="infolabel" checked>
+                <label for="infolabel">Deseo recibir información sobre novedades y ofertas</label>
+            </p>
+
+            <p>
+                <label for="poblacion">Población</label>
+                <select name="poblacion" id="poblacion">
+                    <option value="0">-</option>
+                    <option value="1">Alicante</option>
+                    <option value="2">Madrid</option>
+                    <option value="3">Sevilla</option>
+                    <option value="4">Valencia</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="textarea">Deseo recibir información sobre novedades y ofertas</label><br>
+                <textarea name="texto" id="textarea" placeholder="Escriba aquí su mensaje..." rows="5" cols="100" maxlength="500"></textarea>
+            </p>
+
+            <button>Enviar</button>
+        </form>
+
+    </main>
+
+    <hr>
+    <footer>
+        (C) 2026 - Todos los derechos reservados
+    </footer>
+</body>
+
+</html>

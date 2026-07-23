@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <!-- Título para el navegador y los buscadores -->
+    <title>Ejercicios clase 12</title>
+
+    <!-- Descripción de la página para los buscadores -->
+    <meta name="description" content="Página de tareas de la clase 12: Tarea 12.1 Formularios">
+
+    <!-- Palabras clave para los buscadores -->
+    <meta name="keywords" content="p,h1,h2,h3,h4,h5">
+
+    <!-- Autor de la página -->
+    <meta name="keyword" content="Gabriela Ortali">
+
+    <!-- Favicon de la página -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon" ! Codificación <meta charset="UTF-8">
+
+    <!-- Para que la web sea responsive -->
+    <meta name="vieport" content="#1e7bbf">
+
+</head>
+
+<body>
+    <header>
+        <h1>Tareas 12.2 </h1>
+        <p><a href="index.html">vuelta atrás</a></p>
+        <hr />
+    </header>
+
+    <main>
+        <h2>Formulario estructurado2<h2>
+        <form action="" method="get">
+            <fieldset>
+                <legend>Datos Personales</legend>
+                <p>
+                    <label for="name">Nombre:</label><br>
+                    <input type="text" name="nombre" maxlength="50" required id="name">
+                </p>
+
+                <p>
+                    <label for="lastname">Apellidos:</label><br>
+                    <input type="text" name="apellido" id="lastname" maxlength="50" required>
+                </p>
+
+                <p>
+                    <label for="DNI">Documento:</label><br>
+                    <input type="text" name="dni" id="DNI" maxlength="8" required size="8">
+                </p>
+            </fieldset>
+
+            <fieldset>
+                <legend>Datos de conexión</legend>
+                <p>
+                    <label for="usuario">Ingrese su usuario:</label><br>
+                    <input type="text" name="nombre" maxlength="10" required id="usuario">
+                </p>
+                
+                <p>
+                    <label for="contraseña">Ingrese su contraseña:</label><br>
+                    <input type="password" name="contraseña" minlength="8" required id="contraseña">
+                </p>
+
+                <p>
+                    <label for="repetir">Repite la contraseña:</label><br>
+                    <input type="password" name="repetir" minlength="8" required id="repetir">
+                </p>
+    
+            </fieldset>
+           
+            <button>Enviar</button>
+        </form>
+
+    </main>
+
+    <hr>
+    <footer>
+        (C) 2026 - Todos los derechos reservados
+    </footer>
+</body>
+
+</html>

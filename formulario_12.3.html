@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <!-- Título para el navegador y los buscadores -->
+    <title>Ejercicios clase 12</title>
+
+    <!-- Descripción de la página para los buscadores -->
+    <meta name="description" content="Página de tareas de la clase 12: Tarea 12.1 Formularios">
+
+    <!-- Palabras clave para los buscadores -->
+    <meta name="keywords" content="p,h1,h2,h3,h4,h5">
+
+    <!-- Autor de la página -->
+    <meta name="keyword" content="Gabriela Ortali">
+
+    <!-- Favicon de la página -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon" ! Codificación <meta charset="UTF-8">
+
+    <!-- Para que la web sea responsive -->
+    <meta name="vieport" content="#1e7bbf">
+
+</head>
+
+<body>
+    <header>
+        <h1>Tareas 12.3 </h1>
+        <p><a href="index.html">vuelta atrás</a></p>
+        <hr />
+    </header>
+
+    <main>
+        <h2>Rellena tu CV<h2>
+        <form action="" method="get">
+            <fieldset>
+                <legend>Datos Personales</legend>
+                <p>
+                    <label for="provincia">Provincia:</label><br>
+                    <select name="provincia" id="provincia">
+                        <option value="">-Selecciona-</option>
+                        <option value="BAs">Buenos Aires</option>
+                        <option value="Cba">Cordoba</option>
+                        <option value="SFe">Santa Fe</option>
+                        <option value="Tuc">Tucumán</option>
+                    </select>
+                </p>
+
+                <p>
+                    Fecha de Nacimiento: <br>  
+                    <input type="number" name="dia" min="1" max="31"> de
+                    <select name="mes" id="mesnacimiento">
+                        <option value="">-Selecciona-</option>
+                        <option value="1">Enero</option>
+                        <option value="2">Febrero</option>
+                        <option value="3">Marzo</option>    
+                        <option value="4">Abril</option>
+                        <option value="5">Mayo</option>   
+                        <option value="6">Junio</option>
+                        <option value="7">Julio</option>
+                        <option value="8">Agosto</option> 
+                        <option value="9">Septiembre</option>
+                        <option value="10">Octubre</option>
+                        <option value="11">Noviembre</option>
+                        <option value="12">Diciembre</option>
+                    </select>
+                    de
+                     <input type="number" name="año" min="1900"> 
+                </p>
+
+                <p>
+                   <label for="temas">Temas de interes:</label><br>
+                   <select name="temas" id="temas" size="4" multiple> <!-- el multiple es para que se puedan elegir más de una opcion-->
+                      <option value="1">Administración de base de datos</option>
+                      <option value="2">Análisis y programación de sistemas</option>
+                      <option value="3">Arquitectura</option>
+                      <option value="4">Calidad</option>
+                      <option value="5">ERP, CRM, Busisness Inteligence</option>
+                   </select>
+                </p>
+            </fieldset>
+
+            <button>Enviar</button>
+        </form>
+
+    </main>
+
+    <hr>
+    <footer>
+        (C) 2026 - Todos los derechos reservados
+    </footer>
+</body>
+
+</html>

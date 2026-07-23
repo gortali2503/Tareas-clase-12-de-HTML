@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <!-- Título para el navegador y los buscadores -->
+    <title>Ejercicios clase 12</title>
+
+    <!-- Descripción de la página para los buscadores -->
+    <meta name="description" content="Página de tareas de la clase 12: Tarea 12.1 Formularios">
+
+    <!-- Palabras clave para los buscadores -->
+    <meta name="keywords" content="p,h1,h2,h3,h4,h5">
+
+    <!-- Autor de la página -->
+    <meta name="keyword" content="Gabriela Ortali">
+
+    <!-- Favicon de la página -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon" ! Codificación <meta charset="UTF-8">
+
+    <!-- Para que la web sea responsive -->
+    <meta name="vieport" content="#1e7bbf">
+
+</head>
+
+<body>
+    <header>
+        <h1>Tareas 12.4 </h1>
+        <p><a href="index.html">vuelta atrás</a></p>
+        <hr />
+    </header>
+
+    <main>1
+        <h2>Información sobre el producto<h2>
+        <form action="" method="get"> <!--uso get porque de lo contrario no me deja provar el enviar porque no le puse nada en action  -->
+        <!--<form action="" method="post" enctype="multipart/form-data"> --se reemplaza el GET por el POST mas el-->
+            <!--enctype="multipart/form-data", de lo contrario no subrirán los archivos --> 
+            <fieldset>
+                <legend>Datos básicos</legend>
+                <p>
+                    Nombre:<br>
+                    <input type="text" name="nombre" maxlength="50" required id="name">
+                </p>
+                    <label for="textarea">Descripcion</label><br>
+                    <textarea name="texto" id="textarea" placeholder="Escriba aquí su mensaje..." rows="5" cols="100" maxlength="500"></textarea>
+                </p>
+                <p>
+                    <label for="foto">Foto</label>
+                    <input type="file" name="foto" id="foto"accept="image/*"><br>
+                </p>
+                <p>
+                    <input type="checkbox" name="contador" id="contador">
+                    <label for="contador">Añadir contador de visitas</label>
+                </p>
+            </fieldset>
+        
+            <fieldset>
+                <legend>Datos económicos</legend>
+                <p>
+                    <label for="precio"> Precio:</label>
+                    <input type="number" name="precio" id="precio" step="0.05" min="0"> $
+                    
+                    <label for="impuesto">Impuestos:</label>
+                    <select name="impuesto" id="impuesto">
+                        <option value="">-Selecciona-</option>
+                        <option value="4">4%</option>
+                        <option value="7">7%</option>
+                        <option value="16">16%</option>    
+                        <option value="25">25%</option>
+                        
+                    </select>
+                </p>
+
+                <p>
+                    Promoción<br>
+                    <input type="radio" name="promo" value="" id="ninguno" checked> 
+                    <label for="ninguno">Ninguna </label> <br>
+
+                    <input type="radio" name="promo" value="gratis" id ="transporte">
+                    <label for="transporte">Transporte gratuito</label><br>
+                   
+                    <input type="radio" name="promo" value="Desc5%" id ="descuento">
+                    <label for="descuento">Descuento 5%</label>
+                </p>              
+            </fieldset>
+
+            <button>Enviar</button>
+        </form>
+
+    </main>
+
+    <hr>
+    <footer>
+        (C) 2026 - Todos los derechos reservados
+    </footer>
+</body>
+
+</html>
